@@ -1,6 +1,9 @@
 <template>
   <div class="home">
-    Home
+    <div>{{ $store.state.count }}</div>
+    <div>{{ $store.getters.double }}</div>
+    <button @click="$store.commit('increment')">Increment</button>
+    <button @click="$store.dispatch('increment')">Decrement</button>
   </div>
 </template>
 <script>
